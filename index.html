@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DexNote — Where Study Meets Clarity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">DexNote</a>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="library.html">Library</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to <span class="highlight">DexNote</span></h1>
+    <p class="tagline">Where Study Meets Clarity</p>
+    <a href="library.html" class="btn">Explore Library</a>
+  </section>
+
+  <section class="featured">
+    <h2>Featured Resources</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>📘 Mathematics</h3>
+        <p>Structured guides from algebra to calculus.</p>
+      </div>
+      <div class="card">
+        <h3>🔬 Science</h3>
+        <p>Physics, chemistry, and biology explained simply.</p>
+      </div>
+      <div class="card">
+        <h3>🌍 Humanities</h3>
+        <p>History, civics, and social studies resources.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 DexNote · Where Study Meets Clarity</p>
+  </footer>
+  <script type="module">
+  // Import the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.0.0/firebase-app.js";
+
+  // Your web app's Firebase configuration
+  const firebaseConfig = {
+    apiKey: "your-api-key",
+    authDomain: "dexnote.firebaseapp.com",
+    projectId: "dexnote",
+    storageBucket: "dexnote.appspot.com",
+    messagingSenderId: "xxxx",
+    appId: "xxxx"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+</script>
+
+</body>
+</html>
